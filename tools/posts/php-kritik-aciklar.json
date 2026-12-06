@@ -1,0 +1,76 @@
+{
+ "pill": "Güvenlik uyarısı",
+ "hero": "PHP: iki kritik açık",
+ "heroSize": "84px",
+ "heroSub": "CVE-2026-109618 · CVE-2026-109619",
+ "cta": {
+  "line1": "Morpheus kurulu sürümü",
+  "line2": "kontrol edebilir",
+  "link": "veriteknik.com"
+ },
+ "foot": "Kaynak: PHP projesi güvenlik duyurusu",
+ "cards": [
+  {
+   "icon": "🔓",
+   "title": "Kimlik doğrulaması gerekmiyor",
+   "sub": "Uzaktan kod çalıştırma riski"
+  },
+  {
+   "icon": "🌐",
+   "title": "Web'e bakan her kurulum",
+   "sub": "PHP-FPM, mod_php, php-cgi, FrankenPHP, LiteSpeed"
+  },
+  {
+   "icon": "⬆️",
+   "title": "8.5.12 · 8.4.27 · 8.3.36 · 8.2.35",
+   "sub": "Düzeltilmiş sürümler"
+  },
+  {
+   "icon": "🧯",
+   "title": "Paket gecikirse geçici önlem",
+   "sub": "session.upload_progress.enabled=0"
+  },
+  {
+   "icon": "📅",
+   "title": "PHP 8.1 ve öncesi",
+   "sub": "Artık güncelleme almıyor"
+  }
+ ],
+ "sentences": [
+  {
+   "spoken": "Pe ha pe projesi iki kritik güvenlik açığı duyurdu.",
+   "caption": "PHP projesi iki kritik güvenlik açığı duyurdu."
+  },
+  {
+   "spoken": "İkisi de kimlik doğrulaması olmadan uzaktan kod çalıştırmaya izin verebiliyor.",
+   "caption": "İkisi de kimlik doğrulaması olmadan uzaktan kod çalıştırmaya izin verebiliyor."
+  },
+  {
+   "spoken": "Web isteği karşılayan her kurulum etkileniyor; risk en yüksek mod pe ha pe'de.",
+   "caption": "Web isteği karşılayan her kurulum etkileniyor; risk en yüksek mod_php'de."
+  },
+  {
+   "spoken": "Düzeltilmiş sürümlere güncelleyin.",
+   "caption": "Düzeltilmiş sürümlere güncelleyin: 8.5.12, 8.4.27, 8.3.36, 8.2.35."
+  },
+  {
+   "spoken": "Paket çıkmadıysa aplod progres'i kapatın; bu güncellemenin yerini tutmaz.",
+   "caption": "Paket çıkmadıysa upload progress'i kapatın; bu, güncellemenin yerini tutmaz."
+  },
+  {
+   "spoken": "Pe ha pe sekiz nokta bir ve öncesi artık güncelleme almıyor.",
+   "caption": "PHP 8.1 ve öncesi artık güncelleme almıyor."
+  },
+  {
+   "spoken": "Morfius, Vi Pi Es'inizdeki sürümü kontrol edip güncellemede yardımcı olabilir.",
+   "caption": "Morpheus, VeriTeknik VPS'inizdeki PHP sürümünü kontrol edip güncellemede yardımcı olabilir."
+  }
+ ],
+ "postId": "6ad9275ff413b8477a60d133",
+ "voice": "ElevenLabs eleven_v3, Cem (G5ureynDv8KYGdp7yzj1)",
+ "elevenlabs": {
+  "historyItemId": "DbSGIIWwn8vQqOhQIfur",
+  "flowId": "VRq4oIeiAyxZAjwHZVVL",
+  "note": "Ses 06.12.2026 üretildi; indirme adresi bulut oturumunun vekil sunucusunda engellendi (elevenlabsusercontent.com, 403). Yeniden üretmeden önce ElevenLabs geçmişinden indirin."
+ }
+}

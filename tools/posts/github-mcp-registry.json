@@ -1,0 +1,76 @@
+{
+ "pill": "VeriTeknik MCP",
+ "hero": "GitHub MCP Registry",
+ "heroSize": "84px",
+ "heroSub": "VeriTeknik MCP artık listede",
+ "cta": {
+  "line1": "Kontrol yine sizde:",
+  "line2": "önce görün, sonra onaylayın",
+  "link": "veriteknik.com"
+ },
+ "foot": "VeriTeknik MCP · Claude dizini ve GitHub MCP Registry",
+ "cards": [
+  {
+   "icon": "🔌",
+   "title": "VS Code'dan bağlanın",
+   "sub": "GitHub Copilot MCP sunucu listesinde"
+  },
+  {
+   "icon": "🚀",
+   "title": "Sunucu, yayın, SSL",
+   "sub": "Editörden çıkmadan"
+  },
+  {
+   "icon": "🌐",
+   "title": "DNS kaydı ekleyin",
+   "sub": "Alan adınıza, editörden"
+  },
+  {
+   "icon": "📜",
+   "title": "Logları okutun",
+   "sub": "Sorunun nedenini sorun"
+  },
+  {
+   "icon": "🎫",
+   "title": "Destek talebi açın",
+   "sub": "Aynı sohbetten"
+  }
+ ],
+ "sentences": [
+  {
+   "spoken": "VeriTeknik Emsipi artık GitHub Emsipi Rejistri'de.",
+   "caption": "VeriTeknik MCP artık GitHub MCP Registry'de."
+  },
+  {
+   "spoken": "GitHub Kopaylıt kullananlar VeriTeknik'i Vi Es Kod'dan bulup bağlayabiliyor.",
+   "caption": "GitHub Copilot kullananlar VeriTeknik'i VS Code'dan bulup bağlayabiliyor."
+  },
+  {
+   "spoken": "Editörden çıkmadan sunucu açın, uygulamanızı yayına alın, es es el kurun.",
+   "caption": "Editörden çıkmadan sunucu açın, uygulamanızı yayına alın, SSL kurun."
+  },
+  {
+   "spoken": "Alan adınıza De en es kaydı ekleyin.",
+   "caption": "Alan adınıza DNS kaydı ekleyin."
+  },
+  {
+   "spoken": "Sunucunun loglarını okutup sorunun nedenini sorun.",
+   "caption": "Sunucunun loglarını okutup sorunun nedenini sorun."
+  },
+  {
+   "spoken": "Destek talebi açın.",
+   "caption": "Destek talebi açın."
+  },
+  {
+   "spoken": "Kontrol yine sizde: komut çalışmadan önce listeyi görüp onaylarsınız.",
+   "caption": "Kontrol yine sizde: komut çalışmadan önce listeyi görüp onaylarsınız."
+  }
+ ],
+ "postId": "6ad144dae9d24eb724937f83",
+ "voice": "ElevenLabs eleven_v3, Cem (G5ureynDv8KYGdp7yzj1)",
+ "elevenlabs": {
+  "historyItemId": "yvOlV5TVO3VunQKBMujZ",
+  "flowId": "vv7UCneVdOSzCieUD8bD",
+  "note": "Ses 06.12.2026 üretildi; indirme adresi bulut oturumunun vekil sunucusunda engellendi (elevenlabsusercontent.com, 403). Yeniden üretmeden önce ElevenLabs geçmişinden indirin."
+ }
+}
